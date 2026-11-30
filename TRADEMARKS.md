@@ -8,7 +8,7 @@ Meguustudio releases open-source software under each repository's designated `LI
 
 Protected brand assets include:
 - The studio name **`Meguustudio`** and domain **`meguustudio.tech`**
-- The Meguustudio **`M`-Astraea logomark**, custom **`W4` wordmark**, and **`by Meguustudio`** endorsement badges
+- The Meguustudio **Logomark** and **wordmark**
 - Official product names and standalone product icons
 
 ## Permitted Nominative Use
