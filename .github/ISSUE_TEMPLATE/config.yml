@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security Vulnerability (Private Report)
+    url: https://github.com/meguustudio/.github/blob/main/SECURITY.md
+    about: Please report security issues privately via Security Advisories or security@meguustudio.tech — never in public Issues.
+  - name: Meguustudio Hub
+    url: https://meguustudio.tech
+    about: Official studio hub, documentation, and privacy policy.
